@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeBag | MochilaSegura - Innovación y Seguridad</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+        
+        h1, h2, h3 {
+            margin: 0;
+            color: #222;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #111b2b;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #4CAF50;
+            background: #fff;
+            padding: 5px 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4CAF50;
+        }
+
+        /* Sección Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #1f2a40 0%, #111b2b 100%);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        /* Contenedores de Sección */
+        .section-container {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #111b2b;
+        }
+
+        /* Videos */
+        .video-wrapper {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            max-width: 900px;
+            border-radius: 10px;
+            outline: none;
+        }
+
+        /* Galería de Imágenes */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-card img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Sección Acerca del Equipo y Mercado */
+        .team-section {
+            background-color: #fff;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .team-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .team-video {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: #45a049;
+        }
+
+        /* Modificador de botón azul para la estadística */
+        .btn-blue {
+            background-color: #2196F3;
+        }
+        .btn-blue:hover {
+            background-color: #1976D2;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #111b2b;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px 0;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🔒 SafeBag</div>
+        <nav>
+            <a href="#innovacion">El Problema y la Solución</a>
+            <a href="#galeria">Diseño y Prototipos</a>
+            <a href="#mercado">Estudio de Mercado</a>
+            <a href="#equipo">Acerca del Equipo</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Seguridad, tecnología y confort en cada paso.</h1>
+        <p>MochilaSegura (SafeBag) nace para combatir la crisis dual estudiantil: problemas de postura por exceso de peso e inseguridad global. Con GPS, sensor de peso, y alarma antirrobo, somos tu mejor aliado.</p>
+    </section>
+
+    <section id="innovacion" class="section-container">
+        <h2 class="section-title">Conoce la Innovación de MochilaSegura</h2>
+        <div class="video-wrapper">
+            <video controls poster="WhatsApp Image 2026-05-27 at 12.41.40.jpeg">
+                <source src="WhatsApp Video 2026-05-27 at 12.41.52.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de videos.
+            </video>
+            <p style="margin-top: 15px; color: #555;">Presentación oficial del proyecto MochilaSegura: Abordando la salud y la seguridad del ciudadano global.</p>
+        </div>
+    </section>
+
+    <section id="galeria" class="section-container">
+        <h2 class="section-title">Ingeniería y Diseño de SafeBag</h2>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="WhatsApp Image 2026-05-27 at 12.41.40.jpeg" alt="SafeBag Vista General">
+                <h3>Vista General y Estructura</h3>
+                <p>Componentes electrónicos y distribución de espacios.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="WhatsApp Image 2026-05-27 at 12.41.40 (1).jpeg" alt="Simulación y Prototipo">
+                <h3>Prototipo y Simulación</h3>
+                <p>Despiece del prototipo inicial y ubicación de sensores.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="WhatsApp Image 2026-05-27 at 12.41.40 (2).jpeg" alt="Esquema Eléctrico y Despiece">
+                <h3>Esquema de Conexión</h3>
+                <p>Módulo de control, GPS, y conexión Bluetooth a la App Móvil.</p>
+            </div>
+            <div class="gallery-card">
+                <img src="WhatsApp Image 2026-05-27 at 12.41.40 (3).jpeg" alt="Materiales y Dimensiones">
+                <h3>Materiales y Dimensiones</h3>
+                <p>Capacidad de 20-25 L y detalles de la tela exterior impermeable.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mercado" class="section-container">
+        <h2 class="section-title">Estudio de Mercado y Viabilidad</h2>
+        <div class="team-section" style="background-color: #e3f2fd;">
+            <div class="team-info" style="text-align: center;">
+                <h3 style="color: #1976D2; font-size: 1.8em; margin-bottom: 15px;">Análisis de Precios de SafeBag</h3>
+                <p style="font-size: 1.1em;">Se realizó una encuesta a <strong>30 personas</strong> para analizar el comportamiento del consumidor y determinar cuánto estarían dispuestas a pagar por una mochila tecnológica con cargador y localizador.</p>
+                <div style="background-color: white; padding: 20px; border-radius: 10px; margin: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <p style="font-size: 1.2em; color: #333; margin: 0;"><strong>Conclusión Estadística:</strong> La mayoría de las personas encuestadas estaría dispuesta a pagar entre <strong>$600 y $799 MXN</strong> por la mochila tecnológica, siendo este el intervalo con mayor frecuencia absoluta (9 respuestas).</p>
+                </div>
+                <a href="tabla_frecuencias_mejorada.pdf" class="btn-download btn-blue" download>📊 Descargar Tabla de Frecuencias (.pdf)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo" class="section-container">
+        <h2 class="section-title">El Equipo Detrás del Proyecto</h2>
+        <div class="team-section">
+            <div class="team-info">
+                <h3 style="color: #4CAF50; font-size: 1.5em;">Universidad Autónoma del Estado de México</h3>
+                <p><strong>Plantel:</strong> "Lic. Adolfo López Mateos"</p>
+                <p>Este proyecto es el resultado de un análisis profundo sobre la conducta de los consumidores y la responsabilidad social. Creemos en aplicar la innovación tecnológica para resolver problemas reales del día a día, actuando como ciudadanos globales.</p>
+                
+                <h4 style="margin-top: 20px;">Proyecto de Apoyo Social: "Enchiladas Verdes"</h4>
+                <p>Además del desarrollo tecnológico, nuestro equipo promueve valores como el liderazgo, la empatía y la solidaridad. Recientemente llevamos a cabo un proyecto de recaudación de fondos para apoyar con una despensa básica a la señora Eulalia Bernal Díaz.</p>
+                
+                <a href="final liderazgo.docx" class="btn-download" download>📄 Descargar Proyecto de Liderazgo (.docx)</a>
+            </div>
+            
+            <div class="team-video">
+                <video controls style="border: 2px solid #eee;">
+                    <source src="202605262135.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de videos.
+                </video>
+                <p style="text-align: center; margin-top: 10px; font-size: 0.9em; color: #666;">
+                    Análisis de Psicología: Identidad, Cultura y Consumo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>SafeBag / MochilaSegura</strong></p>
+        <p>Universidad Autónoma del Estado de México | Plantel "Lic. Adolfo López Mateos"</p>
+        <p>&copy; 2026 Equipo 1. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
